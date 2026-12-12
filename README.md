@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Odai Al Massri
 
-<!--
-**odai-al-massri/odai-al-massri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Artificial Intelligence & Computer Science student at Flinders University, Adelaide, Australia.
 
-Here are some ideas to get you started:
+## Technical Background
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Academic project experience in:
+- Python and Prolog
+- Artificial Intelligence and Machine Learning
+- Neural Networks
+- Software Testing
+
+## Career Interests
+
+Artificial Intelligence, Machine Learning and Software Engineering.
+
+Open to internship and industry placement opportunities in 2027.
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/odai-al-massri-004b27455/)
